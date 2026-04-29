@@ -1,0 +1,11 @@
+datasets
+.vscode
+dev-test
+explore
+persist/*
+tools/*
+utils/*
+
+*.zip
+*.env
+*.md
